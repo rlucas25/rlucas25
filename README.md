@@ -36,7 +36,7 @@
 <div align="center">
 
   <img
-    src="https://github-stats-extended.vercel.app/api?username=rlucas25&rank_icon=github&show_icons=true&include_all_commits=true&card_width=900&line_height=24&bg_color=00000000&title_color=FF1744&text_color=AA1744&icon_color=FF1744&border_color=00000000"
+    src="https://github-stats-extended.vercel.app/api?username=rlucas25&rank_icon=github&show_icons=true&include_all_commits=true&card_width=900&line_height=24&bg_color=00000000&title_color=FF1744&text_color=AA1744&icon_color=FF1744&border_color=00000000&cache_seconds=1800&v=2"
     width="100%"
     alt="GitHub Stats"
   />
